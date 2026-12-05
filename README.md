@@ -43,9 +43,9 @@ Fraud recall **0.897**, fraud precision **0.290**.
 ## Dashboard
 Interactive Power BI report: KPI cards, daily fraud trend, fraud rate by hour, heatmap by time of day and week, fraud rate by amount band, and key insights, filtered by transaction type, day and time of day.
 
-![Dashboard](dashboard/screenshot.png)
+![Dashboard](screenshot.png)
 
-- PDF export: [dashboard/dashboard.pdf](dashboard/dashboard.pdf)
+- PDF export: [dashboard/dashboard.pdf](dashboard.pdf)
 - Power BI file (too large for GitHub): [https://drive.google.com/file/d/1nC5o7HJ7jQNTr9VCWdhchLwxSF25wLRI/view?usp=sharing]
 
 ## Recommendations
