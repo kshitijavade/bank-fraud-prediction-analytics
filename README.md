@@ -45,6 +45,7 @@ Interactive Power BI report: KPI cards, daily fraud trend, fraud rate by hour, h
 
 ![Dashboard](screenshot.png)
 
+- Power BI template: [Fraud_Analytics_Dashboard.pbit](Fraud_Analytics_Dashboard.pbit)
 - PDF export: [dashboard/dashboard.pdf](dashboard.pdf)
 - Power BI file (too large for GitHub): [https://drive.google.com/file/d/1nC5o7HJ7jQNTr9VCWdhchLwxSF25wLRI/view?usp=sharing]
 
